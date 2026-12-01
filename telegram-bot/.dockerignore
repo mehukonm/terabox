@@ -1,0 +1,29 @@
+# secrets & local data - never bake into the image
+.env
+.env.*
+!.env.example
+*.session
+*.session-journal
+*.db
+*.sqlite3
+orders.json
+temp_*.jpg
+# build junk
+venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+.git/
+.gitignore
+node_modules/
+**/node_modules/
+website/
+.npm/
+.npm-global/
+.cache/
+.config/
+.local/
+.npmrc
+*.md
+!README.md
